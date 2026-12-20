@@ -1,0 +1,58 @@
+VELORA — TIPS VIDEO AI UGC
+TikTok @velora_hashgraph
+
+BRIEF
+Produk:
+Penonton:
+Masalah:
+Bukti yang bisa difilmkan:
+Aksi berikutnya:
+
+01 HOOK FRAME PERTAMA
+Frame pertama langsung tunjukkan produk dan masalahnya. Kalimat pertama menyebut masalah yang sama. Jangan mulai dari latar kosong.
+
+Prompt:
+First frame [frame]. Next shot shows [demo]. Write three openings for [viewer]: a question, a direct instruction, and a surprising but accurate observation. Maximum seven words each. Pair each line with its first visible action.
+
+02 SATU KLAIM YANG BISA DIFILMKAN
+Pilih satu klaim yang terlihat kamera: bahan, ukuran, detail, atau cara pakai. Jangan klaim yang tidak bisa dibuktikan gambar.
+
+Prompt:
+Use [product], [viewer], [problem], [demo], [evidence], [cta]. Write six lines: moment, frustration, one precise claim, visible action, evidence, next step. Flag anything the evidence does not support.
+
+03 CHARACTER SHEET ENAM VIEW
+Depan, samping kiri, samping kanan, belakang, close-up wajah, close-up detail pakaian. Wajah, rambut, pakaian, aksesori sama persis di semua view dan semua klip.
+
+Prompt:
+Create a six-view character sheet: full-body front, left side, right side, back, face close-up, outfit detail close-up. Same face, hairstyle, outfit, accessories, proportions in every view. Plain light background, no text, no watermark.
+
+04 STORYBOARD PER BEAT
+0-3 detik hook produk jelas. 3-10 detik masalah dan aksi. 10-20 detik detail dibuktikan tangan menyentuh/menunjuk. 20-27 detik hasil. 27-30 detik penutup produk dipegang/digantung rapi.
+
+Prompt:
+Build a 30-second storyboard with timestamped beats: hook, problem, product in use, proof detail, payoff, closing. One meaningful action in every beat, same character, same outfit, same background and props throughout.
+
+05 KUNCI KONSISTENSI
+Wajah sama antar klip. Pakaian sama persis: kerah, lengan, kancing, pita, motif, warna, panjang. Latar dan properti tidak berubah, tidak ada benda muncul/hilang.
+
+Prompt:
+Identity lock: same face, hairstyle, outfit, accessories, background, lighting and props as the reference in every shot. Only movement changes. No face change, no outfit change, no new props.
+
+06 NEGATIVE PROMPT
+No face swap, no facial distortion, no hairstyle change, no outfit color or style change, no motif or logo change, no extra fingers, no twisted limbs, no floating hands, no adult hands on kids products, no adult-size garment, no flickering, no text, no watermark, no background change.
+
+07 CEK FRAME PER BAGIAN
+Bandingkan frame dengan foto produk asli: kerah, lengan, kancing/pita dan panjang talinya, motif, warna, label, hem, ukuran. Cek wajah klip 1 vs klip 2, latar klip 1 vs klip 2, tangan wajar, aktivitas bermakna sepanjang video. Ada beda: jangan upload, perbaiki dulu.
+
+08 EDIT LAYAR KECIL
+Terbaca saat mute. Produk tidak tertutup tombol aplikasi dan keranjang kuning. Caption singkat, musik viral pelan, label AI menyala, link keranjang kuning produk yang sama, jangan tertukar.
+
+CHECKLIST SEBELUM UPLOAD
+[ ] Frame pertama produk jelas
+[ ] Satu klaim terbukti gambar
+[ ] Wajah dan pakaian konsisten antar klip
+[ ] Latar dan properti konsisten
+[ ] Aktivitas bermakna sepanjang video
+[ ] Ukuran dan usia model sesuai deskripsi produk
+[ ] Suara bersih, bukan suara robot generator
+[ ] Keranjang kuning tepat, label AI menyala

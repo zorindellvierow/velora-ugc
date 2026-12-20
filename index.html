@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VELORA — Tips Video AI UGC</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f0f12;color:#f5f5f7}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:34px;margin:8px 0 2px;letter-spacing:.5px}.sub{color:#b9b9c4;margin:0 0 18px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+video{width:100%;border-radius:14px;background:#000;aspect-ratio:9/16;object-fit:cover}
+.card{background:#1a1a20;border:1px solid #2c2c35;border-radius:16px;padding:18px;margin:16px 0}
+input[type=text]{width:100%;padding:13px;border-radius:10px;border:1px solid #3a3a45;background:#101016;color:#fff;font-size:15px}
+button{background:#ff2e63;color:#fff;border:0;padding:13px 20px;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;width:100%;margin-top:12px}
+.copy{width:auto;padding:7px 14px;font-size:13px;margin:8px 0 0}
+pre{white-space:pre-wrap;background:#101016;border:1px solid #2c2c35;border-radius:10px;padding:13px;font-size:14px;line-height:1.5}
+label{display:flex;gap:9px;align-items:flex-start;margin-top:12px;color:#d8d8e0}
+.err{color:#ff7a93;min-height:20px;margin-top:8px}
+img.sheet{width:100%;border-radius:14px;margin:8px 0}
+a{color:#ff7a93}.hidden{display:none}h2{margin-top:28px}
+</style></head><body><div class="wrap">
+<h1>VELORA</h1><p class="sub">Tips Video AI UGC — TikTok @velora_hashgraph</p>
+<div class="vids">
+<video src="assets/demo1.mp4" controls muted playsinline preload="metadata"></video>
+<video src="assets/demo2.mp4" controls muted playsinline preload="metadata"></video>
+<video src="assets/demo3.mp4" controls muted playsinline preload="metadata"></video>
+<video src="assets/demo4.mp4" controls muted playsinline preload="metadata"></video>
+<video src="assets/demo5.mp4" controls muted playsinline preload="metadata"></video>
+</div>
+<div class="card" id="gate">
+<h2 style="margin-top:0">Buka tipsnya</h2>
+<p>Bagikan / repost dulu video TikTok Velora, lalu tempel link share-nya di sini.</p>
+<input type="text" id="link" placeholder="Tempel link vt.tiktok.com atau tiktok.com/...">
+<label><input type="checkbox" id="ok"> Saya sudah membagikan / me-repost video TikTok Velora</label>
+<div class="err" id="err"></div>
+<button onclick="buka()">Buka Tips Velora</button>
+</div>
+<div id="isi" class="hidden">
+<p><a href="assets/VELORA-TIPS-VIDEO-AI-UGC.pdf" download>Unduh PDF Velora</a> · <a href="assets/VELORA-TIPS-VIDEO-AI-UGC.txt" download>Unduh file prompt (.txt)</a></p>
+<h2>Character sheet</h2>
+<img class="sheet" src="assets/sheet1.webp" alt="Character sheet Velora 1">
+<img class="sheet" src="assets/sheet2.webp" alt="Character sheet Velora 2">
+<div id="bab"></div>
+</div></div>
+<script>
+const BAB=[
+["01 Hook frame pertama","Frame pertama langsung tunjukkan produk dan masalahnya. Kalimat pertama menyebut masalah yang sama. Jangan mulai dari latar kosong.","First frame [frame]. Next shot shows [demo]. Write three openings for [viewer]: a question, a direct instruction, and a surprising but accurate observation. Maximum seven words each. Pair each line with its first visible action."],
+["02 Satu klaim yang bisa difilmkan","Pilih satu klaim yang terlihat kamera: bahan, ukuran, detail, atau cara pakai. Jangan klaim yang tidak bisa dibuktikan gambar.","Use [product], [viewer], [problem], [demo], [evidence], [cta]. Write six lines: moment, frustration, one precise claim, visible action, evidence, next step. Flag anything the evidence does not support."],
+["03 Character sheet enam view","Depan, samping kiri, samping kanan, belakang, close-up wajah, close-up detail pakaian. Wajah, rambut, pakaian, aksesori sama persis di semua view dan semua klip.","Create a six-view character sheet: full-body front, left side, right side, back, face close-up, outfit detail close-up. Same face, hairstyle, outfit, accessories, proportions in every view. Plain light background, no text, no watermark."],
+["04 Storyboard per beat","0-3 detik hook produk jelas. 3-10 detik masalah dan aksi. 10-20 detik detail dibuktikan tangan menyentuh/menunjuk. 20-27 detik hasil. 27-30 detik penutup produk dipegang/digantung rapi.","Build a 30-second storyboard with timestamped beats: hook, problem, product in use, proof detail, payoff, closing. One meaningful action in every beat, same character, same outfit, same background and props throughout."],
+["05 Kunci konsistensi","Wajah sama antar klip. Pakaian sama persis: kerah, lengan, kancing, pita, motif, warna, panjang. Latar dan properti tidak berubah, tidak ada benda muncul/hilang.","Identity lock: same face, hairstyle, outfit, accessories, background, lighting and props as the reference in every shot. Only movement changes. No face change, no outfit change, no new props."],
+["06 Negative prompt","Tempel di akhir prompt generate.","No face swap, no facial distortion, no hairstyle change, no outfit color or style change, no motif or logo change, no extra fingers, no twisted limbs, no floating hands, no adult hands on kids products, no adult-size garment, no flickering, no text, no watermark, no background change."],
+["07 Cek frame per bagian","Bandingkan frame dengan foto produk asli: kerah, lengan, kancing/pita dan panjang talinya, motif, warna, label, hem, ukuran. Cek wajah klip 1 vs klip 2, latar klip 1 vs klip 2, tangan wajar, aktivitas bermakna sepanjang video. Ada beda: jangan upload, perbaiki dulu.",""],
+["08 Edit layar kecil","Terbaca saat mute. Produk tidak tertutup tombol aplikasi dan keranjang kuning. Caption singkat, musik viral pelan, label AI menyala, link keranjang kuning produk yang sama, jangan tertukar.",""],
+["09 Checklist sebelum upload","Frame pertama produk jelas · satu klaim terbukti gambar · wajah dan pakaian konsisten · latar konsisten · aktivitas bermakna · ukuran dan usia model sesuai deskripsi · suara bersih · keranjang kuning tepat · label AI menyala.",""]
+];
+document.getElementById('bab').innerHTML=BAB.map(b=>`<h2>${b[0]}</h2><p>${b[1]}</p>`+(b[2]?`<pre>${b[2]}</pre><button class="copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Tersalin'">Copy prompt</button>`:'')).join('');
+function buka(){
+ const v=document.getElementById('link').value.trim(),ok=document.getElementById('ok').checked,e=document.getElementById('err');
+ if(!/(vt\.tiktok\.com|tiktok\.com\/)/i.test(v)){e.textContent='Link-nya belum link TikTok, tempel link share video Velora dulu.';return}
+ if(!ok){e.textContent='Centang dulu konfirmasi sudah membagikan.';return}
+ e.textContent='';document.getElementById('gate').classList.add('hidden');document.getElementById('isi').classList.remove('hidden');
+ document.getElementById('isi').scrollIntoView({behavior:'smooth'});
+}
+</script></body></html>
